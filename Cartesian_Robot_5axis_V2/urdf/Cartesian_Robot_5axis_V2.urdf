@@ -1,0 +1,1089 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="Cartesian_Robot_5axis_V2">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="0.00278450083654924 -0.0985286224497983 1.7008129330867"
+        rpy="0 0 0" />
+      <mass
+        value="653.863882295602" />
+      <inertia
+        ixx="352.2821572566"
+        ixy="-0.00265756774143242"
+        ixz="-0.0590839493802374"
+        iyy="805.930082917274"
+        iyz="-36.6135207374192"
+        izz="507.160523540927" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="Rack_Y">
+    <inertial>
+      <origin
+        xyz="3.03757019537443E-13 -0.0180000000000002 1.03028696685215E-12"
+        rpy="0 0 0" />
+      <mass
+        value="6.78048535413324" />
+      <inertia
+        ixx="0.00276385901346746"
+        ixy="-3.97279184714327E-16"
+        ixz="1.93373992467581E-05"
+        iyy="5.78850760113437"
+        iyz="-2.77933661224699E-18"
+        izz="5.78720832695739" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Rack_Y.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.776470588235294 0.756862745098039 0.737254901960784 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Rack_Y.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Rack_Y_Joint"
+    type="fixed">
+    <origin
+      xyz="0.00067422 0.060226 3.21"
+      rpy="1.5708 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="Rack_Y" />
+    <axis
+      xyz="0 0 0" />
+    <limit
+      lower="0.25"
+      upper="2.3"
+      effort="800"
+      velocity="1" />
+  </joint>
+  <link
+    name="Motor_Axis_Y">
+    <inertial>
+      <origin
+        xyz="0.00406407940575448 0.183254416574545 -2.81608648124987E-05"
+        rpy="0 0 0" />
+      <mass
+        value="5.34048471857902" />
+      <inertia
+        ixx="0.0293982668711641"
+        ixy="-0.000558445720551925"
+        ixz="5.51603684223463E-06"
+        iyy="0.0209786222262418"
+        iyz="1.72499626129981E-05"
+        izz="0.03013075925501" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Motor_Axis_Y.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.776470588235294 0.756862745098039 0.737254901960784 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Motor_Axis_Y.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Motor_Axis_Y_Joint"
+    type="prismatic">
+    <origin
+      xyz="1.3085 -0.018 0.060226"
+      rpy="0 0 0" />
+    <parent
+      link="Rack_Y" />
+    <child
+      link="Motor_Axis_Y" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="0.25"
+      upper="2.3"
+      effort="800"
+      velocity="2" />
+  </joint>
+  <link
+    name="Holder_Axis_X">
+    <inertial>
+      <origin
+        xyz="-0.0598040453318198 0.015529654881091 0.190389922193582"
+        rpy="0 0 0" />
+      <mass
+        value="17.6864985069719" />
+      <inertia
+        ixx="0.387956211842704"
+        ixy="0.00443416443144482"
+        ixz="-0.000264397622562183"
+        iyy="0.640683074182771"
+        iyz="0.00421841561275318"
+        izz="0.416703683904659" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Holder_Axis_X.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Holder_Axis_X.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Holder_Axis_X_Joint"
+    type="fixed">
+    <origin
+      xyz="-0.275 -0.077 0.212"
+      rpy="3.1416 0 3.1416" />
+    <parent
+      link="Motor_Axis_Y" />
+    <child
+      link="Holder_Axis_X" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="Beam_Axis_X">
+    <inertial>
+      <origin
+        xyz="-0.00277245395505643 -0.0067731283955208 -0.15034270585055"
+        rpy="0 0 0" />
+      <mass
+        value="264.16685914205" />
+      <inertia
+        ixx="3.53850123216975"
+        ixy="0.00496112268247836"
+        ixz="0.0113327270683841"
+        iyy="363.298189946301"
+        iyz="0.000613169307670558"
+        izz="362.445521574273" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Beam_Axis_X.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.650980392156863 0.619607843137255 0.588235294117647 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Beam_Axis_X.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Beam_Axis_X_Joint"
+    type="fixed">
+    <origin
+      xyz="-0.00465 0.12783 -1.4384"
+      rpy="1.5708 1.5708 0" />
+    <parent
+      link="Holder_Axis_X" />
+    <child
+      link="Beam_Axis_X" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="Slide_Axis_X">
+    <inertial>
+      <origin
+        xyz="0.0113766950833938 -0.103496240780327 -0.00024188134938008"
+        rpy="0 0 0" />
+      <mass
+        value="20.8453200963933" />
+      <inertia
+        ixx="17.7826863648058"
+        ixy="-2.38856377703818E-07"
+        ixz="1.53723711545227E-05"
+        iyy="17.7827852457516"
+        iyz="-4.35831278391281E-07"
+        izz="0.00165940684855093" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Slide_Axis_X.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.776470588235294 0.776470588235294 0.815686274509804 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Slide_Axis_X.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Slide_Axis_X_Joint"
+    type="fixed">
+    <origin
+      xyz="0.00050364 0.147 -0.25349"
+      rpy="-1.5708 0 -1.5708" />
+    <parent
+      link="Beam_Axis_X" />
+    <child
+      link="Slide_Axis_X" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="Rack_X">
+    <inertial>
+      <origin
+        xyz="0.0180000000003133 0 1.0937917238607E-12"
+        rpy="0 0 0" />
+      <mass
+        value="4.97546511454795" />
+      <inertia
+        ixx="3.2515411556752"
+        ixy="7.04088528377632E-18"
+        ixz="6.01388251883309E-15"
+        iyy="3.25104994180572"
+        iyz="-3.19416397009499E-06"
+        izz="0.00156591433422475" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Rack_X.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.776470588235294 0.756862745098039 0.737254901960784 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Rack_X.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Rack_X_Joint"
+    type="fixed">
+    <origin
+      xyz="-2.61285931659749E-05 0.124999863515328 -0.196245533810173"
+      rpy="-1.5707963267949 0 -1.5707963267949" />
+    <parent
+      link="Beam_Axis_X" />
+    <child
+      link="Rack_X" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="Motor_Axis_X">
+    <inertial>
+      <origin
+        xyz="0.186001092878959 0.00227462771082365 2.11530060241216E-05"
+        rpy="0 0 0" />
+      <mass
+        value="2.99381061547726" />
+      <inertia
+        ixx="0.00637894042641655"
+        ixy="-0.00023633520512802"
+        ixz="-1.38310228551144E-07"
+        iyy="0.00762174496178355"
+        iyz="-5.32179927358766E-07"
+        izz="0.00807356493889667" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Motor_Axis_X.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.250980392156863 0.250980392156863 0.250980392156863 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Motor_Axis_X.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Motor_Axis_X_Joint"
+    type="prismatic">
+    <origin
+      xyz="0.0180000000001002 -0.0522435269820041 -1.03236246267442"
+      rpy="3.14159265358979 0 3.14159265358979" />
+    <parent
+      link="Rack_X" />
+    <child
+      link="Motor_Axis_X" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0.2"
+      upper="2"
+      effort="500"
+      velocity="2" />
+  </joint>
+  <link
+    name="Holder_Axis_XZ">
+    <inertial>
+      <origin
+        xyz="-0.0694644948782219 -0.0462437113506375 -0.714623513493312"
+        rpy="0 0 0" />
+      <mass
+        value="16.0183791972274" />
+      <inertia
+        ixx="0.752767112561032"
+        ixy="-9.95848997834889E-06"
+        ixz="-0.0252942825578883"
+        iyy="0.628693965174286"
+        iyz="8.70855181197446E-05"
+        izz="0.232443280654597" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Holder_Axis_XZ.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Holder_Axis_XZ.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Holder_Axis_XZ_Joint"
+    type="fixed">
+    <origin
+      xyz="0.0180000000001002 0.0522435269820041 -1.03236246267442"
+      rpy="3.14159265358979 0 3.14159265358979" />
+    <parent
+      link="Motor_Axis_X" />
+    <child
+      link="Holder_Axis_XZ" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="Bearings_Axis_Z">
+    <inertial>
+      <origin
+        xyz="-0.0453373740319716 -0.0460478301079625 0.16366752240694"
+        rpy="0 0 0" />
+      <mass
+        value="5.51906296648458" />
+      <inertia
+        ixx="0.00358009364899425"
+        ixy="-2.64371432287616E-13"
+        ixz="-6.41642156126237E-08"
+        iyy="0.00358009379962781"
+        iyz="-6.44259339021133E-08"
+        izz="0.00368889414133903" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Bearings_Axis_Z.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.776470588235294 0.776470588235294 0.815686274509804 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Bearings_Axis_Z.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Bearings_Axis_Z_Joint"
+    type="fixed">
+    <origin
+      xyz="-0.183259101611737 0.117223346115933 -0.751566946940533"
+      rpy="-1.5707963267949 0 3.14159265358979" />
+    <parent
+      link="Holder_Axis_XZ" />
+    <child
+      link="Bearings_Axis_Z" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="Motor_Axis_Z">
+    <inertial>
+      <origin
+        xyz="6.08338576846279E-06 0.00755882571215594 0.00229257241100722"
+        rpy="0 0 0" />
+      <mass
+        value="2.99381061210403" />
+      <inertia
+        ixx="0.0080737585913401"
+        ixy="-9.85369558815495E-09"
+        ixz="-5.67958674464532E-07"
+        iyy="0.00637894041705026"
+        iyz="-0.000236489571241918"
+        izz="0.00762155129798991" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Motor_Axis_Z.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.250980392156863 0.250980392156863 0.250980392156863 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Motor_Axis_Z.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Motor_Axis_Z_Joint"
+    type="fixed">
+    <origin
+      xyz="-0.26182892570891 -0.185801568740419 -0.383952774084302"
+      rpy="1.5707963267949 0 3.14159265358979" />
+    <parent
+      link="Holder_Axis_XZ" />
+    <child
+      link="Motor_Axis_Z" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="Rack_Z">
+    <inertial>
+      <origin
+        xyz="3.10862446895044E-13 5.32907051820075E-15 -0.0179999999989184"
+        rpy="0 0 0" />
+      <mass
+        value="3.81531985929139" />
+      <inertia
+        ixx="1.53011887640045"
+        ixy="-1.99615399018706E-06"
+        ixz="-1.7630664118842E-18"
+        iyy="0.0012169175077435"
+        iyz="5.43681253042635E-16"
+        izz="1.53051168481859" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Rack_Z.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.776470588235294 0.756862745098039 0.737254901960784 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Rack_Z.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Rack_Z_Joint"
+    type="prismatic">
+    <origin
+      xyz="-0.052162 -0.1215 -0.66866"
+      rpy="1.5708 0 3.1416" />
+    <parent
+      link="Motor_Axis_Z" />
+    <child
+      link="Rack_Z" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0.45"
+      upper="1.3"
+      effort="200"
+      velocity="3" />
+  </joint>
+  <link
+    name="Beam_Z_Axis">
+    <inertial>
+      <origin
+        xyz="-0.0109962175527367 -0.00213649069343802 0.237246747864176"
+        rpy="0 0 0" />
+      <mass
+        value="45.3130399323873" />
+      <inertia
+        ixx="37.4345786195418"
+        ixy="0.0010645239029703"
+        ixz="0.581917492546399"
+        iyy="37.6402889069948"
+        iyz="-0.0527127680498236"
+        izz="0.790634610018737" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Beam_Z_Axis.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Beam_Z_Axis.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Beam_Z_Axis_Joint"
+    type="fixed">
+    <origin
+      xyz="0.0016669 -0.0010149 -0.136"
+      rpy="1.5708 -1.5708 0" />
+    <parent
+      link="Rack_Z" />
+    <child
+      link="Beam_Z_Axis" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="Sliders_Axis_Z">
+    <inertial>
+      <origin
+        xyz="0.0501592366342081 -0.0432091013336784 -1.30000000000005"
+        rpy="0 0 0" />
+      <mass
+        value="26.2864932964124" />
+      <inertia
+        ixx="14.7860972008453"
+        ixy="-2.05082904482932E-18"
+        ixz="1.2737226058713E-13"
+        iyy="14.7860972008453"
+        iyz="-9.55587833490866E-15"
+        izz="0.00322827584274233" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Sliders_Axis_Z.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.776470588235294 0.776470588235294 0.815686274509804 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Sliders_Axis_Z.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Sliders_Axis_Z_Joint"
+    type="fixed">
+    <origin
+      xyz="-0.1 -0.01226 -1.3"
+      rpy="3.1416 0 -1.5708" />
+    <parent
+      link="Beam_Z_Axis" />
+    <child
+      link="Sliders_Axis_Z" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="Palier_Gripper">
+    <inertial>
+      <origin
+        xyz="3.01980662698043E-13 0 1.06403774680075E-12"
+        rpy="0 0 0" />
+      <mass
+        value="1.19541519294006" />
+      <inertia
+        ixx="0.0154566355580684"
+        ixy="-1.22580800783385E-16"
+        ixz="-2.88983818800976E-17"
+        iyy="0.0307245993228843"
+        iyz="-2.61307509984004E-17"
+        izz="0.0154566355580689" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Palier_Gripper.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.776470588235294 0.756862745098039 0.737254901960784 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Palier_Gripper.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Palier_Gripper_Joint"
+    type="revolute">
+    <origin
+      xyz="0 0 1.455"
+      rpy="-1.5708 0 -1.5708" />
+    <parent
+      link="Beam_Z_Axis" />
+    <child
+      link="Palier_Gripper" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="270"
+      effort="30"
+      velocity="3" />
+  </joint>
+  <link
+    name="Holder_Gripper">
+    <inertial>
+      <origin
+        xyz="3.57609486023591E-07 1.48131366728421E-07 0.00926106517978442"
+        rpy="0 0 0" />
+      <mass
+        value="37.3158246537311" />
+      <inertia
+        ixx="1.54689771412156"
+        ixy="2.8275992658422E-15"
+        ixz="6.81632984464933E-16"
+        iyy="3.58314945497476"
+        iyz="-1.07126827022757E-14"
+        izz="5.12326965601139" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Holder_Gripper.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Holder_Gripper.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Holder_Gripper_Joint"
+    type="fixed">
+    <origin
+      xyz="0 -0.0720000000000895 0"
+      rpy="1.5707963267949 -1.53844749244355 3.14159265358979" />
+    <parent
+      link="Palier_Gripper" />
+    <child
+      link="Holder_Gripper" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="Gripper_Right">
+    <inertial>
+      <origin
+        xyz="0.0216484599817894 -0.00112843557429088 0.0291980985480523"
+        rpy="0 0 0" />
+      <mass
+        value="7.9575502122321" />
+      <inertia
+        ixx="0.313150322346091"
+        ixy="0.000646222309711535"
+        ixz="-0.0152229276007088"
+        iyy="0.0553601291115526"
+        iyz="0.000623518560792535"
+        izz="0.311862254737857" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Gripper_Right.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Gripper_Right.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Gripper_Right_Joint"
+    type="prismatic">
+    <origin
+      xyz="-0.48757 -0.0005 -0.042"
+      rpy="-3.1416 0 3.1416" />
+    <parent
+      link="Holder_Gripper" />
+    <child
+      link="Gripper_Right" />
+    <axis
+      xyz="-1 0 0" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="Gripper_Left">
+    <inertial>
+      <origin
+        xyz="0.0215114935268064 -0.00120937315539749 0.029198098540583"
+        rpy="0 0 0" />
+      <mass
+        value="7.95755021660362" />
+      <inertia
+        ixx="0.313150322353998"
+        ixy="0.000646222301992301"
+        ixz="-0.0152229272277747"
+        iyy="0.055360129114227"
+        iyz="0.000632404266630959"
+        izz="0.311862254753013" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Gripper_Left.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Gripper_Left.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Gripper_Left_Joint"
+    type="prismatic">
+    <origin
+      xyz="0.48739 -0.00050004 -0.042"
+      rpy="3.1416 0 0" />
+    <parent
+      link="Holder_Gripper" />
+    <child
+      link="Gripper_Left" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="Motor_Rot_Pince">
+    <inertial>
+      <origin
+        xyz="0.00219057005407919 0.194796103651098 -2.37804982239354E-06"
+        rpy="0 0 0" />
+      <mass
+        value="1.97525405803296" />
+      <inertia
+        ixx="0.00471445589846647"
+        ixy="-3.72595526819573E-05"
+        ixz="1.34157106742248E-06"
+        iyy="0.00261142360275176"
+        iyz="3.08043421485709E-07"
+        izz="0.00496512188637276" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Motor_Rot_Pince.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Motor_Rot_Pince.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Motor_Rot_Pince_Joint"
+    type="fixed">
+    <origin
+      xyz="-0.209748547246158 0 1.4550000000002"
+      rpy="-1.5707963267949 0 -1.5707963267949" />
+    <parent
+      link="Beam_Z_Axis" />
+    <child
+      link="Motor_Rot_Pince" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="Sliders_Axis_Y">
+    <inertial>
+      <origin
+        xyz="-1.46549439250521E-14 -0.149999637794058 -1.98000013648358"
+        rpy="0 0 0" />
+      <mass
+        value="40.4731924784515" />
+      <inertia
+        ixx="53.9668630724326"
+        ixy="1.20997492304209E-18"
+        ixz="-3.75975049486309E-13"
+        iyy="53.9670516116937"
+        iyz="0.000134515696640435"
+        izz="0.00496886803065935" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Sliders_Axis_Y.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.776470588235294 0.776470588235294 0.815686274509804 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Cartesian_Robot_5axis_V2/meshes/Sliders_Axis_Y.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Sliders_Axis_Y_Joint"
+    type="fixed">
+    <origin
+      xyz="-2.00000013648204 -0.149999637795061 3.05"
+      rpy="3.14159265358979 1.5707963267949 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="Sliders_Axis_Y" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+</robot>

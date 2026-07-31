@@ -1,0 +1,1 @@
+controller_joint_names: ['', 'Motor_Axis_Y_Joint', 'Motor_Axis_X_Joint', 'Rack_Z_Joint', 'Palier_Gripper_Joint', 'Gripper_Right_Joint', 'Gripper_Left_Joint', ]
